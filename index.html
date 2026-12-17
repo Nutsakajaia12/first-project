@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Booking</title>
+</head>
+<body>
+    <h1>სასტუმროს დაჯავშნა</h1>
+    <p>
+        <label for="name">სახელი</label>
+        <input id="name" name="name">
+    </p>
+    <p> 
+        <label for="surname">გვარი</label>
+        <input id="surname" name="surname">
+    </p>
+    <p>
+        <label for="phone">ტელეფონი</label>
+        <input id="phone" name="phone number" type="tel">
+    </p>
+    <p>
+        <label for="check-in">ჩამოსვლის თარიღი</label>
+        <input id="checkin" name="checkindate" type="date">
+    </p>
+    <p> 
+        <label for="checkout">გამგზავრების თარიღი</label>
+        <input id="checkout" name="checkoutdate" type="date">
+    </p>
+    <p>
+        <label for="guests">სტუმრების რაოდენობა</label>
+        <input id="guests" name="numberofguests" type="number">
+    </p>
+    <p> 
+        <label for="city">ქალაქი</label>
+        <select id="city" name="city">
+            <option>თბილისი</option>
+            <option>ბათუმი</option>
+            <option>ყაზბეგი</option>
+        </select>
+    </p>
+    <p>ოთახის ტიპი
+        <input type="radio" id="singlebed" name="roomtype" value="singlebed">
+        <label for="singlebed">ერთადგილიანი</label>
+        <input type="radio" id="doublebed" name="roomtype" value="doublebed">
+        <label for="doublebed">ორადგილიანი</label>
+        <input type="radio" id="familyroom" name="roomtype" value="familyroom">
+        <label for="familyroom">ოჯახური</label>
+    </p>
+    <p>დამატებითი სერვისები
+        <input type="checkbox" id="breakfast" name="additional services">
+        <label for="breakfast">საუზმე</label>
+        <input type="checkbox" id="transport" name="additional service">
+        <label for="transport">ტრანფერი</label>
+        <input type="checkbox" id="parking" name="additional service">
+        <label for="parking">პარკინგი</label>
+    </p>
+    <p>
+        <label for="note">კომენტარი</label>
+        <textarea id="note" name="note"></textarea>
+    </p>
+    <p>
+        <button>შეკვეთა</button>
+    </p>
+    <!-- 🏠 საშინაო დავალება: სასტუმროს ოთახის დაჯავშნა
+
+შექმენით ფაილი hotel.html. მასში უნდა იყოს სათაური h1 და დაჯავშნის ფორმა შემდეგი ველებით:
+სახელი და გვარი
+ტელეფონი (tel)
+ჩამოსვლის თარიღი (date)
+გამგზავრების თარიღი (date)
+სტუმრების რაოდენობა (number)
+ქალაქი (select): თბილისი, ბათუმი, ყაზბეგი
+ოთახის ტიპი (radio): ერთადგილიანი, ორადგილიანი, ოჯახური
+დამატებითი სერვისები (checkbox): საუზმე, ტრანსფერი, პარკინგი
+კომენტარი (textarea)
+ღილაკი „დაჯავშნა“
+ყველა ველს უნდა ჰქონდეს label და name. გაგზავნის შემდეგ ყველა მნიშვნელობა URL-ში უნდა ჩანდეს.
+ჩაბარება: Teams-ში ატვირთეთ hotel.html. -->
+</body>
+</html>
